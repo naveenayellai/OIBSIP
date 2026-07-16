@@ -1,0 +1,6 @@
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+requests>=2.28.0
+# Note: For microphone support in SpeechRecognition, PyAudio is required.
+# If you are on Windows, you can install PyAudio using: pip install pyaudio
+# If PyAudio fails to install or load, this Assistant automatically drops back to interactive typed text mode, keeping speech results functional!

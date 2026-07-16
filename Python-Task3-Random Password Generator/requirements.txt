@@ -1,0 +1,5 @@
+pyperclip
+pyttsx3
+SpeechRecognition
+PyAudio
+colorama

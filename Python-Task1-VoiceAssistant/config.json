@@ -1,0 +1,15 @@
+{
+    "user_name": "User",
+    "default_city": "New York",
+    "openweathermap_api_key": "",
+    "smtp_settings": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "your_test_email@gmail.com",
+        "sender_password": "your_app_password"
+    },
+    "custom_commands": {
+        "sing a song": "La la la, python is great, coding makes us celebrate!",
+        "introduce yourself": "I am a smart voice assistant built for Oasis Infobyte. I can tell the time, set reminders, fetch weather, and look up general knowledge."
+    }
+}

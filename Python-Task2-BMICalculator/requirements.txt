@@ -1,0 +1,4 @@
+# Python BMI Calculator Requirements
+# This project is built using Python's standard library (Tkinter, SQLite3, re, math).
+# No external package installations are needed via pip.
+# Tested and fully working with Python 3.8+ on Windows/MacOS/Linux.
